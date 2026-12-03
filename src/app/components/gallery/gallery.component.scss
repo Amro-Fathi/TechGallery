@@ -1,0 +1,237 @@
+.page {
+  min-height: 100vh;
+  color: #f1e8e8;
+  background: #171113;
+
+  .gallery {
+    border-radius: 20px;
+    background: #28191e;
+    border: 1px solid rgba(241, 232, 232, 0.1);
+
+    .img {
+      position: relative;
+      flex: 1.5;
+      min-width: 0;
+      overflow: hidden;
+      border-radius: 16px;
+      cursor: pointer;
+
+      img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        transition: transform 0.5s;
+      }
+    }
+
+    .info {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 10px;
+      row-gap: 10px;
+      .count {
+        font-size: 14px;
+        letter-spacing: 2px;
+        color: #e04452;
+      }
+      p {
+        color: rgba(241, 232, 232, 0.6);
+      }
+
+      .buttons {
+        display: flex;
+        gap: 12px;
+
+        button {
+          width: 50%;
+          padding: 14px;
+          border-radius: 12px;
+          cursor: pointer;
+          color: #f1e8e8;
+          background: transparent;
+          border: 1px solid rgba(241, 232, 232, 0.1);
+          transition: 0.2s;
+
+          &:hover {
+            border-color: #e04452;
+          }
+
+          &.next {
+            background: #e04452;
+            border-color: #e04452;
+
+            &:hover {
+              filter: brightness(1.1);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+
+    .icon {
+      position: relative;
+      width: 160px;
+      overflow: hidden;
+      border-radius: 14px;
+      cursor: pointer;
+      background: #28191e;
+      opacity: 0.55;
+      transition-duration: 0.5s;
+
+
+      span {
+        position: absolute;
+        left: 10px;
+        bottom: 10px;
+        min-width: 25px;
+        padding: 5px 8px;
+        border-radius: 15px;
+        font-size: 12px;
+        text-align: center;
+        background: rgba(23, 17, 19, 0.85);
+      }
+
+      &:hover {
+        opacity: 1;
+        transform: translateY(-4px);
+      }
+
+      &.active {
+        opacity: 1;
+        box-shadow: 0 0 0 3px #e04452;
+
+        span {
+          color: #f1e8e8;
+          background: #e04452;
+        }
+      }
+    }
+  }
+}
+
+.popup {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(23, 17, 19, 0.92);
+  backdrop-filter: blur(8px);
+
+  .close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #f1e8e8;
+    cursor: pointer;
+    background: transparent;
+    border: 1px solid rgba(241, 232, 232, 0.1);
+
+    &:hover {
+      background: #e04452;
+      border-color: #e04452;
+    }
+  }
+
+  .content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 1000px;
+
+    .picture {
+      flex: 1;
+      min-width: 0;
+
+      img {
+        width: 100%;
+        max-height: 70vh;
+        display: block;
+        border-radius: 20px;
+        border: 1px solid rgba(241, 232, 232, 0.1);
+      }
+
+      p {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 16px 4px 0;
+
+        b {
+          font-size: 22px;
+        }
+
+        small {
+          font-size: 14px;
+          font-weight: 700;
+          letter-spacing: 2px;
+          color: #e04452;
+        }
+      }
+    }
+
+    .arrow {
+      width: 50px;
+      height: 50px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      font-size: 30px;
+      line-height: 1;
+      color: #f1e8e8;
+      cursor: pointer;
+      background: #e04452;
+      border: none;
+      transition: transform 0.2s;
+
+      &:hover {
+        transform: scale(1.1);
+      }
+    }
+  }
+}
+
+@media (max-width: 800px) {
+  .page .header h1 {
+    font-size: 34px;
+  }
+
+  .page .hero {
+    flex-direction: column;
+
+    .hero-img {
+      flex: none;
+      height: 260px;
+    }
+
+    .hero-info h2 {
+      font-size: 28px;
+    }
+  }
+
+  .page .thumbs .thumb {
+    width: 105px;
+    height: 80px;
+  }
+
+  .popup .content .arrow {
+    width: 40px;
+    height: 40px;
+  }
+}

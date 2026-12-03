@@ -1,0 +1,57 @@
+<section class="page p-5">
+  <div class="head text-center mb-4">
+    <h1 class="fw-bold display-4">Gallery</h1>
+  </div>
+
+  <div class="gallery py-4 mb-4">
+    <div class="row g-5">
+      <div class="col-lg-6">
+        <div class="img" (click)="openPopup()">
+          <img [src]="'assets/images/' + active.img" />
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="info">
+          <span class="count">{{ current + 1 }} / {{ products.length }}</span>
+          <h2>{{ active.title }}</h2>
+          <p>{{ active.desc }}</p>
+
+          <div class="buttons">
+            <button (click)="prev()">Prev</button>
+            <button class="next" (click)="next()">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="icons">
+    @for (product of products; track $index) {
+      <div class="icon" [class.active]="$index === current" (click)="select($index)">
+        <img [src]="'assets/images/' + product.img" class="img-fluid" />
+        <span>{{ $index + 1 }}</span>
+      </div>
+    }
+  </div>
+
+  @if (open) {
+    <div class="popup" (click)="closePopup()">
+      <button class="close" (click)="closePopup()">✕</button>
+
+      <div class="content" (click)="stopPropagation($event)">
+        <button class="arrow" (click)="prev()">‹</button>
+
+        <div class="picture">
+          <img [src]="'assets/images/' + active.img" />
+          <p>
+            <b>{{ active.title }}</b>
+            <small>{{ current + 1 }} / {{ products.length }}</small>
+          </p>
+        </div>
+
+        <button class="arrow" (click)="next()">›</button>
+      </div>
+    </div>
+  }
+</section>
