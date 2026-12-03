@@ -1,59 +1,163 @@
-# Gallery
+# 🖥️ TechGallery — Tech Product Showcase
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.4.
+An interactive technology product gallery built with **Angular**. Browse a collection of tech products, explore their details, navigate between items, and view products in an enlarged image popup.
 
-## Development server
+[View Repository](https://github.com/Amro-Fathi/TechGallery)
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
+## ✨ Features
+
+- **Product Showcase** — Browse a collection of 24 technology products.
+- **Product Details** — View each product's name and description.
+- **Previous / Next Navigation** — Move between products with continuous navigation.
+- **Thumbnail Navigation** — Jump directly to any product.
+- **Image Popup** — Open larger product images in an interactive popup.
+- **Responsive Layout** — Built using Bootstrap and custom SCSS.
+- **Dynamic Content** — Product information is managed through a TypeScript data array.
+
+## 🛠️ Built With
+
+| Technology | Purpose |
+|---|---|
+| Angular 22 | Frontend framework |
+| TypeScript | Application logic |
+| SCSS | Custom styling |
+| Bootstrap 5 | Responsive layout |
+| Vitest | Unit testing setup |
+
+## 📸 Gallery Collection
+
+The gallery features 24 technology products, including:
+
+- Laptops and smartphones
+- Wireless headphones and earbuds
+- Gaming controllers, keyboards, and mice
+- Graphics cards and gaming PCs
+- Smart watches and tablets
+- Cameras, microphones, and webcams
+- Monitors, speakers, and storage devices
+- VR headsets and smart-home accessories
+
+Each product includes its own image, title, and description.
+
+## 📁 Project Structure
+
+```text
+TechGallery/
+├── public/
+│   └── assets/
+│       └── images/              # Product images (1.png – 24.png)
+├── src/
+│   ├── app/
+│   │   ├── components/
+│   │   │   └── gallery/
+│   │   │       ├── gallery.component.html
+│   │   │       ├── gallery.component.scss
+│   │   │       └── gallery.component.ts
+│   │   ├── app.html
+│   │   ├── app.ts
+│   │   └── app.config.ts
+│   ├── styles/
+│   │   └── abstracts/
+│   ├── index.html
+│   ├── main.ts
+│   └── styles.scss
+├── angular.json
+├── package.json
+└── README.md
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## 🚀 Getting Started
 
-## Code scaffolding
+### Prerequisites
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Node.js
+- npm (project specifies npm 11.19.0)
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Check your installed versions:
 
 ```bash
-ng generate --help
+node --version
+npm --version
 ```
 
-## Building
+### Installation
 
-To build the project run:
+**1. Clone the repository**
 
 ```bash
-ng build
+git clone https://github.com/Amro-Fathi/TechGallery.git
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+**2. Navigate to the project directory**
 
 ```bash
-ng test
+cd TechGallery
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+**3. Install dependencies**
 
 ```bash
-ng e2e
+npm install
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+### Run Locally
 
-## Additional Resources
+Start the Angular development server:
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+```bash
+npm start
+```
+
+Open your browser at:
+
+```text
+http://localhost:4200
+```
+
+The application automatically reloads whenever you modify the source files.
+
+## 🎮 How to Use
+
+1. Browse the currently selected product and its description.
+2. Use **Next** and **Prev** to navigate through the collection.
+3. Click any thumbnail to select a specific product.
+4. Click the main product image to open the enlarged popup.
+5. Navigate between images using the popup arrows.
+6. Close the popup using the close button or backdrop.
+
+## 📜 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm start` | Starts the development server |
+| `npm run build` | Creates a production build |
+| `npm run watch` | Builds and watches for changes |
+| `npm test` | Runs unit tests |
+
+## 🧠 What I Practiced
+
+This project helped me strengthen my understanding of Angular and frontend development through:
+
+- Building standalone Angular components.
+- Rendering dynamic collections using Angular's `@for` control flow.
+- Using property binding and event binding.
+- Managing component state and user interactions.
+- Implementing conditional rendering with `@if`.
+- Building interactive image navigation.
+- Organizing styles using component-level SCSS.
+- Creating responsive layouts with Bootstrap.
+
+## 👨‍💻 Author
+
+**Amro Fathi**
+
+- GitHub: [@Amro-Fathi](https://github.com/Amro-Fathi)
+- Project: [TechGallery](https://github.com/Amro-Fathi/TechGallery)
+
+---
+
+<p align="center">
+  Built with Angular 💙
+</p>
